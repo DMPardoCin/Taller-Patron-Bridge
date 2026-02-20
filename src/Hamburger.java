@@ -34,7 +34,7 @@ public class Hamburger {
 
     @Override
     public String toString() {
-        return "Hamburger [typeOfBread=" + typeOfBread + ", typeOfMeat=" + typeOfMeat
-                + ", cheese=" + cheese + ", additionalIngredients=" + additionalIngredients + "]";
+        return "Hamburger [typeOfBread=" + typeOfBread +"\n"+ ", typeOfMeat=" + typeOfMeat+"\n"
+                + ", cheese=" + cheese +"\n"+ ", additionalIngredients=" + additionalIngredients + "]";
     }
 }
